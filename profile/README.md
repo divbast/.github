@@ -26,6 +26,7 @@ under looser settings than the image ships with.
 | [Prowlarr](https://github.com/Prowlarr/Prowlarr), indexer manager | `ghcr.io/divbast/prowlarr` | [prowlarr-oci-image](https://github.com/divbast/prowlarr-oci-image) |
 | [Radarr](https://github.com/Radarr/Radarr), movie collection manager | `ghcr.io/divbast/radarr` | [radarr-oci-image](https://github.com/divbast/radarr-oci-image) |
 | [SABnzbd](https://github.com/sabnzbd/sabnzbd), Usenet downloader (every release tag, pre-releases included) | `ghcr.io/divbast/sabnzbd` | [sabnzbd-oci-image](https://github.com/divbast/sabnzbd-oci-image) |
+| [Seerr](https://github.com/seerr-team/seerr), media request manager for Jellyfin, Plex and Emby | `ghcr.io/divbast/seerr` | [seerr-oci-image](https://github.com/divbast/seerr-oci-image) |
 | [Sonarr](https://github.com/Sonarr/Sonarr), TV series manager (v5 beta, the develop line) | `ghcr.io/divbast/sonarr` | [sonarr-oci-image](https://github.com/divbast/sonarr-oci-image) |
 | [WriteFreely](https://github.com/writefreely/writefreely), federated blogging | `ghcr.io/divbast/writefreely` | [writefreely-oci-image](https://github.com/divbast/writefreely-oci-image) |
 
