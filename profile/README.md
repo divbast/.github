@@ -37,8 +37,8 @@ under looser settings than the image ships with.
 Everything a build names is pinned by version or digest; the C libraries
 compiled into the FrankenPHP binary are the exception, resolved at build
 time.
-Renovate proposes each update as a pull request that merges itself only
-once every test passes. A merge never
+Renovate proposes each update as a pull request and adds it to the merge
+queue only once every test on it has passed. A merge never
 publishes on its own: each image's daily run publishes when its main
 branch has moved, so users see at most one new image a day.
 
